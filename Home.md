@@ -1,6 +1,6 @@
 Welcome to the Siamese's Development wiki!
 
-# To find the default parameter for n-gram
+# To find the optimal n-gram size
 * Use Bellon's data set for measuring MRR, and find the best MRR value across multiple _n_ values (n \in [1, 20]).
 * The Bellon's clone pairs are created from **BellonClonesReader** project.
 
