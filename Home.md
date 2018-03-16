@@ -18,7 +18,7 @@ Done processing 2177 clone pairs.
 Selected 1297 clone pairs.
 ```
 
-* Then, Siamese is used to index the 3 projects (j2sdk1.4.0-javax-swing, eclipse-jdtcore, netbeans-javadoc).
+* Then, Siamese is used to index the 3 projects (`j2sdk1.4.0-javax-swing`, `eclipse-jdtcore`, `netbeans-javadoc`).
 * The search is done using 255 filtered type-3 clone pairs (>= 10 lines)
 * To start the experiment, run
 ```bash
